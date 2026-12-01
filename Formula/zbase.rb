@@ -1,8 +1,8 @@
 class Zbase < Formula
   desc "A fast, native chat client"
   homepage "https://github.com/cameroncooper/zbase"
-  url "https://github.com/cameroncooper/zbase/archive/refs/tags/v1.0.27.tar.gz"
-  sha256 "b1d73f47c2a52b0374a64470a07cde0ebf3851c682f5e5d527f1f992a24ed9f3"
+  url "https://github.com/cameroncooper/zbase/archive/refs/tags/v1.0.28.tar.gz"
+  sha256 "5e9a95b0cdbe4f4d00524f14117af9b9789fa3e5e605f7c07ae95f5f3974efaf"
   license "MIT"
 
   depends_on "rust" => :build
